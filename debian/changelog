@@ -1,3 +1,11 @@
+firmware-nonfree (20200122-1+linaro1) unstable; urgency=medium
+
+   * Changes,
+    - debian/config: Add qcom-sdm845 firmware package
+    - debian/config: atheros ath10k add WCN3990 firmware
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Wed, 01 Apr 2020 14:24:26 -0600
+
 firmware-nonfree (20200122-1) unstable; urgency=medium
 
   * New upstream version:
