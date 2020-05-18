@@ -1,3 +1,10 @@
+firmware-nonfree (20200421-1+linaro1) unstable; urgency=medium
+
+  * Added SDM845 Adreno 630 ZAP and WLAN DSP symlink to qcom-soc firmware
+    package.
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Mon, 18 May 2020 13:27:51 -0500
+
 firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
 
   * New upstream version:
