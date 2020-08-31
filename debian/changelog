@@ -1,3 +1,97 @@
+firmware-nonfree (20200817-1) UNRELEASED; urgency=medium
+
+  * New upstream version:
+    - Mellanox: Add new mlxsw_spectrum firmware xx.2008.1036
+    - linux-firmware: update NXP SDSD-8997 firmware image
+    - amdgpu: update navi10 firmware for 20.30
+    - amdgpu: update navi14 firmware for 20.30
+    - amdgpu: update picasso firmware for 20.30
+    - amdgpu: update raven firmware for 20.30
+    - amdgpu: update raven2 firmware for 20.30
+    - amdgpu: update renoir firmware for 20.30
+    - amdgpu: update vega10 firmware for 20.30
+    - amdgpu: update vega12 firmware for 20.30
+    - amdgpu: update vega20 firmware for 20.30
+    - i915: Add HuC firwmare v7.5.0 for TGL
+    - i915: Add DMC firmware 2.08 for TGL
+    - i915: Add DMC firmware 2.02 for RKL
+    - rtl_bt: Update RTL8822C BT UART firmware to 0x0599_8A4F
+    - brcm: Add brcmfmac43455-sdio.raspberrypi,3-model-a-plus.txt symlink
+  * add rtw88 RTL8821C firmware (closes: #969000)
+
+ -- maximilian attems <maks@debian.org>  Mon, 24 Aug 2020 17:47:31 +0200
+
+firmware-nonfree (20200721-1) unstable; urgency=medium
+
+  * New upstream version:
+    - QCA: Update WCN3991 FW files
+    - amdgpu: add UVD firmware for SI asics
+    - QCA: Update Bluetooth firmware for QCA6390
+    - linux-firmware: Update firmware file for Intel Bluetooth 9260
+    - linux-firmware: Update firmware file for Intel Bluetooth 9560
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - QCA: Add correct bin file for WCN3991
+    - Update binary firmware for MT7663 based devices to include firmware offload feature and low power feature.
+    - rtl_nic: update firmware for RTL8125B
+    - Update to 20200629111339 version to aligh SDK. Mainly fix DFS false alarm.
+  * add RTL8822C WoW firmware (closes: #968272)
+  * add RTL8152/RTL8153 firmware (closes: #962972)
+
+  [ Jeremy Stanley ]
+  * brcm80211: include the NVRAM config file needed by GPD Pocket
+    and Win UMPCs
+
+ -- maximilian attems <maks@debian.org>  Mon, 24 Aug 2020 14:55:53 +0200
+
+firmware-nonfree (20200619-1) unstable; urgency=medium
+
+  [maximilian attems]
+  * New upstream version:
+    - linux-firmware: add rebb firmware for mt7663
+    - QCA: Add Bluetooth firmware for QCA9377
+    - linux-firmware: add firmware for MT7915E
+    - rtw88: update firmware information and README
+    - iwlwifi: update 8265 FW
+    - iwlwifi: update FWs to core47-142 release
+    - rtw88: RTL8821C: add firmware file v24.5
+    - iwlwifi: update and add new FWs from core50-70 and core52-81 releases
+    - mrvl: add firmware for Prestera ASIC devices
+    - cxgb4: Update firmware to revision 1.24.17.0
+    - rtw88: RTL8822C: update firmware version to v9.9
+    - linux-firmware: Update firmware file for Intel Bluetooth 9260
+    - linux-firmware: Update firmware file for Intel Bluetooth 9560
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - rtl_nic: add firmware for RTL8125B
+    - amdgpu: update navi14 firmware from 20.20 release
+    - amdgpu: update navi10 firmware from 20.20 release
+    - amdgpu: update vega10 firmware from 20.20 release
+    - amdgpu: update vega12 firmware from 20.20 release
+    - amdgpu: update vega20 firmware from 20.20 release
+    - amdgpu: add vega20 TA firmware from 20.20 release
+    - amdgpu: update raven firmware from 20.20 release
+    - amdgpu: update raven2 firmware from 20.20 release
+    - amdgpu: update picasso firmware from 20.20 release
+    - amdgpu: update renoir firmware from 20.20 release
+   * add rtl8168fp-3 for Realtek's RTL8168fp/RTL8117. (closes: #956224)
+   * add firmware-qcom-soc breaks and replaces against old firmware-qcom-media.
+     (closes: #966025)
+
+  [ Lucas Nussbaum ]
+  * README.source: fix option name
+  * qlogic: Add new firmware versions for the QLogic QL45000 series.
+    Closes: #963558
+
+  [ Hideki Yamane ]
+  * add Realtek RTL8125 firmware. (closes: #947356)
+
+  [ Aníbal Limón ]
+  * qcom-soc: Add SDM845 Adreno 630/WLAN DSP SDM845 firmware
+  * qcom-soc: Add missing _base to fw files for pkg desc
+
+ -- maximilian attems <maks@debian.org>  Fri, 24 Jul 2020 17:13:23 +0200
+
 firmware-nonfree (20200421-1+linaro1) unstable; urgency=medium
 
   * Added SDM845 Adreno 630 ZAP and WLAN DSP symlink to qcom-soc firmware
@@ -5,7 +99,7 @@ firmware-nonfree (20200421-1+linaro1) unstable; urgency=medium
 
  -- Aníbal Limón <anibal.limon@linaro.org>  Mon, 18 May 2020 13:27:51 -0500
 
-firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
+firmware-nonfree (20200421-1) unstable; urgency=medium
 
   * New upstream version:
     - iwlwifi: update FWs for 3168, 7265D, 9000, 9260, 8000, 8265 and cc
@@ -27,7 +121,6 @@ firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
     - copy-firmware: Create symlinks from WHENCE file
     - Remove duplicate symlinks
     - misc-nonfree: nvidia: Update Tegra210 XUSB firmware to v50.24
-    - amd-graphics: amdgpu: update navi10 vcn firmware
     - atheros: ath10k: QCA6174 hw3.0: update board-2.bin
     - atheros: ath10k: QCA9887 hw1.0: update firmware-5.bin to 10.2.4-1.0-00047
     - atheros: ath10k: QCA9888 hw2.0: update firmware-5.bin to
@@ -37,12 +130,10 @@ firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
       10.4-3.9.0.2-00070
     - amd-graphics: amdgpu: update raven microcode for 19.50
     - amd-graphics: amdgpu: update picasso microcode for 19.50
-    - amd-graphics: amdgpu: update navi10 firmware for 19.50
     - atheros: qca: update bluetooth firmware for QCA6174
     - netronome: nfp: update Agilio SmartNIC flower firmware to rev
       AOTC-2.12.A.13
     - amd-graphics amdgpu: update raven2 firmware for 19.50
-    - amd-graphics: amdgpu: update to latest navi10 firmware from 19.50
     - realtek: rtl_bt: Update RTL8822C BT FW to V0x0998_C2B4
     - realtek: rtl_nic: update firmware for RTL8153A
     - amd-graphics: drm/amdgpu: update to latest 19.50 firmware for raven
@@ -55,11 +146,9 @@ firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
     - iwlwifi: Update firmware file for Intel Bluetooth AX201
     - iwlwifi: Update firmware file for Intel Bluetooth AX200
     - misc-nonfree: cxgb4: Update firmware to revision 1.24.14.0
-    - amd-graphics: amdgpu: update navi10 firmware for 20.10
     - amd-graphics: amdgpu: update picasso firmware for 20.10
     - amd-graphics: amdgpu: update raven firmware for 20.10
     - amd-graphics: amdgpu: update raven2 firmware for 20.10
-    - amd-graphics: amdgpu: update renoir firmware for 20.10
     - amd-graphics: amdgpu: update vega10 firmware for 20.10
     - amd-graphics: amdgpu: update vega12 firmware for 20.10
     - amd-graphics: amdgpu: update vega20 firmware for 20.10
@@ -92,8 +181,33 @@ firmware-nonfree (20200421-1) UNRELEASED; urgency=medium
   * Rename firmware-qcom-sdm845 to firmware-qcom-soc
   * Merge firmware-qcom-media into firmware-qcom-soc, leaving a transitional
     package
+  * copyright: Fix invalid license names
+  * misc-nonfree: Add Broadcom/Cypress Bluetooth firmware for HTC Vive
+  * libertas: Add NXP 88W8977-SDIO and 88W8997-SDIO firmware
+  * bnx2x: Include Broadcom NetXtreme II 10Gb 57710, 57711 and 57712 firmware
+    version 7.13.15.0 (for Linux 5.5 onward)
+  * amd-graphics: Add "Navi 10", "Navi 14", and "Renoir" firmware
+  * amd-graphics: Add "Picasso", "Raven", and "Raven 2" TA firmware
+  * amd-graphics: Add "Raven refresh" RLC firmware
+  * misc-nonfree: Add new versions of Intel "Broxton", "Geminilake",
+    "Icelake", "Kabylake", and "Skylake" HuC firmware
+  * misc-nonfree: Add Intel "Icelake" DMC firmware version 1.09
+  * misc-nonfree: Add Intel "Comet Lake", "Elkhart Lake", and "Tiger Lake"
+    graphics firmware
+  * misc-nonfree: Add Nvidia Tegra 186 and 194 XHCI firmware
+  * misc-nonfree: Add Nvidia TU102/TU104/TU106 and TU116/TU117 signed firmware
+  * netronome: Add Agilio CX and LX firmware supporting BPF or SR-IOV
+  * netxen: Include firmware description and version in package description
 
- -- Salvatore Bonaccorso <carnil@debian.org>  Sun, 22 Dec 2019 11:07:23 +0100
+  [ maximilian attems ]
+  * Update to linux-support 5.7.0-1.
+  * README.source: add git link to upstream repo and run instructions.
+
+  [ Andres Salomon ]
+  * brcm80211: include the various NVRAM config files needed by Raspberry Pi
+    boards (closes: #964028).
+
+ -- maximilian attems <maks@debian.org>  Wed, 15 Jul 2020 10:41:40 +0200
 
 firmware-nonfree (20200122-1+linaro1) unstable; urgency=medium
 
