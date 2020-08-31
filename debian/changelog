@@ -1,4 +1,4 @@
-firmware-nonfree (20200817-1) UNRELEASED; urgency=medium
+firmware-nonfree (20200817-1+linaro1) unstable; urgency=medium
 
   [maximilian attems]
   * New upstream version:
